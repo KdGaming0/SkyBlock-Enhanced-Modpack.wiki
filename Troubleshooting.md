@@ -1,5 +1,3 @@
-# Troubleshooting
-
 If you're running into problems, try the fixes below.
 
 ---
