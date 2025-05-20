@@ -14,7 +14,7 @@ If that doesn’t help, move on to the next step.
 ## Game Crashes on Launch
 
 **Fix:**
-- Make sure you’ve allocated 3–4 GB of RAM.
+- Make sure you’ve allocated 3–4 GB of RAM (see [How to Add RAM](How-to-Add-RAM) for help).
 
 
 Still having issues? Send the `latest.log` or crash report to the modpack Discord or GitHub issue tracker.
@@ -31,10 +31,20 @@ Still crashing? Upload the `latest.log` or crash report to the issue tracker or 
 
 ---
 
+## Low fps or Lag While Playing
+
+**Fix:**
+- Remember to install Optifine. A [guide](https://modrinth.com/modpack/skyblock-enhanced) can be found on the Modrinth page under _How to Install Optifine (Manual Installation Required)_.
+- Due to Optifine's licensing, it cannot be included in the modpack and must be installed manually. Optifine improves performance and enables custom Skyblock textures.
+
+Still lagging? Upload your `latest.log` to the issue tracker or start a discussion.
+
+---
+
 ## Stuttering or Lag While Playing
 
 **Fix:**
-- Allocate more RAM (3–4 GB is usually enough).
+- Allocate more RAM (3–4 GB is usually enough) (see [How to Add RAM](How-to-Add-RAM) for help).
 - If your PC has more than 8 GB of RAM, use 4 GB for the game.
 
 Still lagging? Upload your `latest.log` to the issue tracker or start a discussion.
@@ -44,7 +54,7 @@ Still lagging? Upload your `latest.log` to the issue tracker or start a discussi
 ## Stuttering When Playing Dungeons
 
 **Fix:**
-- Try allocating 4 GB of RAM if your system has more than 8 GB total.
+- Try allocating 4 GB of RAM if your system has more than 8 GB total (see [How to Add RAM](How-to-Add-RAM) for help).
 - Disable the **Dungeon Guide** mod and test performance.
 - If that helps, consider using **Dungeon Rooms** as an alternative (it's not as detailed, but lighter).
 
