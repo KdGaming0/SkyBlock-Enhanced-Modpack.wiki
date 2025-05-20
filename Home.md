@@ -7,6 +7,6 @@ This wiki will help you:
 - Fix common errors
 - Understand performance problems
 
-If you're new, start with the [Quick Start - install guide](https://modrinth.com/modpack/skyblock-enhanced#how-to-install) on the Modrinth page.
+If you're new, start with the [How to install](https://modrinth.com/modpack/skyblock-enhanced#how-to-install) guide on the Modrinth page.
 
 If you're having issues, visit the [Troubleshooting](Troubleshooting) page.
