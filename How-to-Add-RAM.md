@@ -11,8 +11,8 @@ It’s usually in the bottom-left corner or in the sidebar.
 
 ## 2. Find the Memory (RAM) Setting
 
-Look for a setting called **"Memory"**, **"Max RAM"**, or **"Allocated Memory"**.  
-There will often be a slider or a text box with a number like `2000 MB` or `4096 MB`.
+Look for a setting **Default instance options** on Modrinth App or **"Memory"**, **"Max RAM"**, or **"Allocated Memory"** for other launchers.  
+Then find the Memory allocated slider if on the Modrinth App. There will often be a slider or a text box with a number like `2000 MB` or `4096 MB`.
 
 ---
 
